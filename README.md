@@ -80,10 +80,10 @@ pantry-cosine-matcher/
 ├── .gitignore                           # Ignores Python bytecode, virtualenvs, and local artifacts
 ├── LICENSE                              # MIT open-source license
 ├── README.md                            # Architecture, setup, and usage documentation
-└── recipe_substitutability_advanced.py  # Core scoring engine, JSON loader, and CLI prompts
+└── main.py                              # Core scoring engine, JSON loader, and CLI prompts
 ```
 
-## Realistic Roadmap
+## Roadmap
 
 **[ ] Automated Unit & Property Tests (pytest):** Add tests covering JSON schema edge cases, weight normalization, dietary filtering, and recipe-context boosting so changes to vectorization or scoring stay verified.
 
