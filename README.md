@@ -50,12 +50,12 @@ Because all edits happen in the browser, you can open the repository in **GitHub
     python -m venv .venv
     source .venv/bin/activate
     ```
-    Using uv:
+    Using `uv`:
     ```bash
     uv venv
     source .venv/bin/activate
     ```
-    Using poetry:
+    Using `poetry`:
     ```bash
     poetry init --no-interaction
     poetry add numpy scikit-learn scipy
