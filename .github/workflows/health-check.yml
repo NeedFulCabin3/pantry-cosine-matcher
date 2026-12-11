@@ -24,5 +24,5 @@ jobs:
 
       - name: Run syntax check and engine smoke verification
         run: |
-          python -m py_compile recipe_substitutability_advanced.py
+          python -m py_compile main.py
           python -c "from recipe_substitutability_advanced import DEFAULT_CORPUS, RecipeSubstitutabilityEngine; engine = RecipeSubstitutabilityEngine(DEFAULT_CORPUS); res = engine.recommend('unsalted butter', top_k=3, required_dietary_tag='vegan', recipe_context_ingredients=['lemon juice']); assert len(res) == 3"
