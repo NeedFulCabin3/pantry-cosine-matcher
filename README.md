@@ -1,4 +1,4 @@
-# pantry-cosine-matcher
+# Pantry Cosine Matcher
 
 Quantify functional food substitutions using sparse feature matrices and cosine similarity across culinary roles, flavor profiles, dietary tags, and recipe contexts.
 
